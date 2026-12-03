@@ -45,7 +45,7 @@ jobs:
         # rather than asserted. The floor is whatever the feature range in
         # karaf-features demands; the ceiling end is the newest released
         # Horizon.
-        horizon: ['36.0.5']
+        horizon: ['36.0.6']
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
