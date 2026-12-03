@@ -49,6 +49,12 @@ updates:
       opennms:
         patterns:
           - opennms/*
+    ignore:
+      # Horizon 36 supports PostgreSQL 14 to 18. Its installer aborts on 19
+      # with "Unsupported database version", so core never starts. Drop this
+      # rule when the pinned Horizon accepts PostgreSQL 19.
+      - dependency-name: postgres
+        versions: [">= 19"]
 
   # The sandbox's snmpd image pins its base by digest (Scorecard's
   # pinned-dependencies check); this keeps the digest current.
