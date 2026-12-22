@@ -8,7 +8,7 @@
 # interface alias, so the rows carry no ifAlias and the info series no
 # if_alias for this node, which is exactly what the docs say about an
 # empty value.
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 RUN apk add --no-cache net-snmp net-snmp-tools
 COPY snmpd.conf /etc/snmp/snmpd.conf
 EXPOSE 161/udp
