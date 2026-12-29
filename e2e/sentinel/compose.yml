@@ -105,7 +105,7 @@ services:
       retries:  20
 
   core:
-    image: opennms/horizon:36.0.6
+    image: opennms/horizon:37.0.0
     command: ["-s"]
     stop_grace_period: 2s
     depends_on:
@@ -133,7 +133,7 @@ services:
       start_period: 30s
 
   minion:
-    image: opennms/minion:36.0.6
+    image: opennms/minion:37.0.0
     command: ["-f"]
     depends_on:
       kafka:
@@ -151,7 +151,7 @@ services:
       start_period: 30s
 
   sentinel:
-    image: opennms/sentinel:36.0.6
+    image: opennms/sentinel:37.0.0
     command: ["-f"]
     depends_on:
       postgres:
